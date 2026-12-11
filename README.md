@@ -26,20 +26,20 @@ Currently looking for **SDE / full-stack internships**.
 
 ### Featured work
 
-| Project | What it does | Stack | |
+| Project | What it does | Stack | Demo |
 |---|---|---|---|
-| **[Relay](https://github.com/nishantsahu258-afk/relay-api-studio)** | API workbench, mock server, webhook inspector | Next.js, TypeScript, Express, MongoDB | [Live](https://frontend-nishant-sahu1.vercel.app) |
+| **[Relay](https://github.com/nishantsahu258-afk/relay-api-studio)** | API workbench, fault-injection mock server, live webhook inspector | Next.js, TypeScript, Express, MongoDB | [Live](https://frontend-nishant-sahu1.vercel.app) |
 | **[Aura AI](https://github.com/nishantsahu258-afk/Aura-AI)** | Multimodal AI chat with streamed Gemini replies and 8-model fallback | React, Express, MongoDB, SSE | [Live](https://aura-ai-lemon-zeta.vercel.app/) |
 | **[ELUME](https://github.com/nishantsahu258-afk/ELUME)** | E-commerce storefront with JWT HttpOnly-cookie auth and 29 integration tests | React, Express, MongoDB | [Live](https://elume-nine.vercel.app/) |
 | **[Portfolio](https://github.com/nishantsahu258-afk/portfolio)** | My personal site — motion-driven, responsive, shipped on Vercel | React, Vite, Tailwind, GSAP | [Live](https://portfolio-nishant-sahu1.vercel.app) |
 
 ### Stack
 
-**Frontend** — React, Next.js, TypeScript, Tailwind CSS, Vite, GSAP
-**Backend** — Node.js, Express, REST APIs, JWT, Server-Sent Events, Webhooks
-**Data** — MongoDB, Mongoose, MongoDB Atlas
-**Security** — bcrypt, HttpOnly cookies, CSRF protection, rate limiting, SSRF guards
-**Testing & tooling** — Supertest, Puppeteer, Git, Postman, ESLint, Vercel, Render
+- **Frontend** — React, Next.js, TypeScript, Tailwind CSS, Vite, GSAP
+- **Backend** — Node.js, Express, REST APIs, JWT, Server-Sent Events, Webhooks
+- **Data** — MongoDB, Mongoose, MongoDB Atlas
+- **Security** — bcrypt, HttpOnly cookies, CSRF protection, rate limiting, SSRF guards
+- **Testing & tooling** — Supertest, Puppeteer, Git, Postman, ESLint, Vercel, Render
 
 ### How I work
 
